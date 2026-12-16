@@ -44,7 +44,7 @@
 
 <!--END_SECTION:waka-->
 
-⏳ **Year Progress:** { ████████████████████████████▁▁ } 95.54% as on ⏰ 15-Dec-2026
+⏳ **Year Progress:** { ████████████████████████████▁▁ } 95.74% as on ⏰ 16-Dec-2026
 
 ---
 
@@ -65,7 +65,7 @@
 ### <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="20" /> A Famous Fact/Quote:
 <a href="https://github.com/marketplace/actions/quote-readme">
 <!--STARTS_HERE_QUOTE_README-->
-• <i>The first word spoken on the internet was “lo”. It was supposed to be “login” but the computer crashed after the first two letters.</i>
+<i>❝IMDb is one of the oldest websites on the internet, and began on Usenet in 1990 as a list of “actresses with beautiful eyes.”❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 </a>
 
